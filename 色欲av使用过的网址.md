@@ -1,4 +1,5 @@
-### 色欲av历史网址列表 (2022-7-02更新)
+### 色欲av历史网址列表 (2022-7-03更新)
+* seyuavfb1.com ~ seyuavfb15.com
 * http://sy142.com/
 * http://sy194.com/
 * http://sy232.com/
