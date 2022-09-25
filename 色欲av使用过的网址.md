@@ -16,3 +16,9 @@
 * http://sy441.com/
 * http://sy442.com/
 * http://sy464.com/
+* http://sy465.com/
+* http://sy498.com/
+* http://sy501.com/
+* http://sy551.com/
+* http://sy572.com/
+* http://sy582.com/
